@@ -6,7 +6,7 @@ i. Installation
  - check change location to "C:\Programe Files\Java\jre1.8.0_291" (jre1.8.0_291 is the current version)
 
 ## 2. Tomcat
- - Download from https://tomcat.apache.org/download-9.cgi (windows 10: 32-bit/64-bit)
+ - Download from https://tomcat.apache.org/download-80.cgi (windows 10: 32-bit/64-bit)
 _Note:_
 _Tomcat is a servlet container_
 _Servlet container is the java application_
