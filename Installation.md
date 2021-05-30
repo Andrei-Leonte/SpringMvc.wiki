@@ -17,7 +17,7 @@ After download configure this:
  - user name: "admin", password "admin"
  - roles: "manager-gui"
  - java script virtual machine "C:\Programe Files\Java\jre1.8.0_291", is the java installation
- - folder to install "C:\Program Files\Apache Software Foundation\Tomcat 10.0"
+ - folder to install "C:\Program Files\Apache Software Foundation\Tomcat 8.5"
 
 ## 3. Glassfish
 Web Profile is like Tomcat, which does not include EJB support. We need **Full profile**.
